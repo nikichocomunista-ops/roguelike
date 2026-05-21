@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b24jn6lj2wwfo"]
+
+[node name="partida" type="Node2D"]
+
+[node name="mapa" type="Node2D" parent="."]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="mapa"]
